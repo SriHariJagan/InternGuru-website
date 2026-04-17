@@ -49,12 +49,14 @@ const Navbar = () => {
         <div className="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
           {/* LEFT */}
           <div className="flex items-center gap-10">
-            <img
-              src="/logo.png" // 👉 replace with your actual path
-              alt="InternGuru Logo"
-              className="h-12 w-25 object-contain"
-            />
-
+            <Link to="/" className="flex items-center gap-2 group">
+              <img
+                src="/logo.png" // 👉 replace with your actual path
+                alt="InternGuru Logo"
+                className="h-12 w-25 object-contain"
+              />
+            </Link>
+            
             {/* DESKTOP MENU */}
             <div className="hidden md:flex items-center gap-8">
               {Object.keys(NAVBAR_DATA).map((key) => {

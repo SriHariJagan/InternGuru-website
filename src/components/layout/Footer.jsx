@@ -10,11 +10,15 @@ const Footer = () => {
         <div className="grid md:grid-cols-2 lg:grid-cols-4 gap-10 mb-12">
           {/* BRAND */}
           <div>
-            <img
-              src="/logo.png" // 👉 replace with your actual path
-              alt="InternGuru Logo"
-              className="h-12 w-25 object-contain"
-            />
+
+            <Link to="/" className="flex items-center gap-2 group">
+              <img
+                src="/logo.png" // 👉 replace with your actual path
+                alt="InternGuru Logo"
+                className="h-12 w-25 object-contain"
+              />
+            </Link>
+            
             <p className="text-sm text-gray-400 leading-relaxed mb-4">
               Your one-stop platform for internships, jobs, and career-building
               programs.
